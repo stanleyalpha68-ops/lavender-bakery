@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#211822">
+<meta name="description" content="Explore the Lavender Bakery counter, from flaky croissants to slow-fermented bread and seasonal sweets.">
+<title>Lavender Bakery | Bread &amp; Pastry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="top">
+  <a class="logo" href="#top" aria-label="Lavender Bakery home"><span class="sprig" aria-hidden="true"></span><span>Lavender <small>BAKERY</small></span></a>
+  <nav aria-label="Main navigation"><a href="#counter">The Counter</a><a href="#story">Our Story</a></nav>
+  <a class="button header-button" href="#counter">Explore the menu</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <span class="eyebrow">BREAD &amp; PASTRY</span>
+      <h1 id="hero-title">Flaky by nature.<br><em>Slow by choice.</em></h1>
+      <p>Flaky layers, slow-fermented loaves, and something sweet for the road.</p>
+      <a class="button primary" href="#counter">Browse the menu</a>
+    </div>
+  </section>
+  <div class="counter-band">
+    <a href="#counter" data-menu-link="pastry">Laminated pastries</a>
+    <a href="#counter" data-menu-link="bread">Slow-fermented bread</a>
+    <a href="#counter" data-menu-link="sweet">Sweets &amp; tarts</a>
+  </div>
+  <section id="counter" class="counter wrap" aria-labelledby="counter-title">
+    <div class="counter-heading"><div class="section-head reveal"><span class="eyebrow">THE MENU</span><h2 id="counter-title">On the <em>counter</em></h2></div>
+    <div class="filters" role="group" aria-label="Filter the menu">
+      <button type="button" data-filter="all" aria-pressed="true">All bakes</button>
+      <button type="button" data-filter="pastry" aria-pressed="false">Pastries</button>
+      <button type="button" data-filter="bread" aria-pressed="false">Bread</button>
+      <button type="button" data-filter="sweet" aria-pressed="false">Sweets</button>
+    </div>
+    </div>
+    <p class="sr-only" role="status" id="filter-status"></p>
+    <div class="menu-grid">
+      <article class="card" data-category="pastry"><div class="photo"><img src="assets/croissant.jpg" alt="Golden butter croissant on a dark ceramic plate" loading="lazy"></div><div class="card-copy"><h3>Butter Croissant</h3><p>Crackly outside, soft honeycomb inside.</p></div></article>
+      <article class="card" data-category="sweet"><div class="photo"><img src="assets/bun.jpg" alt="Sweet bun with lavender glaze" loading="lazy"></div><div class="card-copy"><h3>Lavender Honey Bun</h3><p>A pillowy bun with a floral honey glaze.</p></div></article>
+      <article class="card" data-category="pastry"><div class="photo"><img src="assets/chocolate.jpg" alt="Flaky pain au chocolat" loading="lazy"></div><div class="card-copy"><h3>Pain au Chocolat</h3><p>Dark chocolate tucked into buttery layers.</p></div></article>
+      <article class="card" data-category="bread"><div class="photo"><img src="assets/sourdough.jpg" alt="Round sourdough loaf with a deeply browned crust" loading="lazy"></div><div class="card-copy"><h3>Country Sourdough</h3><p>A deeply browned crust and a gently tangy crumb.</p></div></article>
+      <article class="card" data-category="sweet"><div class="photo"><img src="assets/tart.jpg" alt="Tart topped with raspberries and blueberries" loading="lazy"></div><div class="card-copy"><h3>Berry Custard Tart</h3><p>Vanilla custard and bright berries in a crisp shell.</p></div></article>
+    </div>
+  </section>
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="story-photo"><img src="assets/story.jpg" alt="Flour-dusted hands shaping dough on a wooden workbench" loading="lazy"></div>
+    <div class="story-copy reveal"><span class="eyebrow">OUR STORY</span><h2 id="story-title">The time<br><em>in the dough</em></h2><p>At Lavender Bakery, we love what happens when you give dough time. The starter wakes up, the flavor deepens, and the butter stays cold enough to make those shatteringly crisp layers.</p><p>That’s the rhythm we bake to. There’s always room at the counter for one more.</p><a class="button" href="#counter">Back to the counter</a></div>
+  </section>
+</main>
+<footer class="footer"><a class="logo" href="#top"><span class="sprig" aria-hidden="true"></span><span>Lavender <small>BAKERY</small></span></a><a href="#top">Back to top</a></footer>
+</body>
+</html>
+
